@@ -1,26 +1,26 @@
-# 🚀 AI-Based-Meeting-Notes-Generation-System
+# AI-Based-Meeting-Notes-Generation-System
 
 An AI-powered online meeting platform inspired by Zoom, built using **React.js**, **Node.js**, **Express.js**, **MongoDB**, **WebRTC**, and **Socket.IO**. 
 The platform enables real-time video conferencing, live chat, speech-to-text transcription, and automatic AI-generated meeting notes using Hugging Face's BART transformer model.
 
 ---
 
-## 📌 Features
+## Features
 
-- 🎥 Real-time video conferencing using WebRTC
-- 💬 Live chat with Socket.IO
-- 👥 Create and join secure meeting rooms
-- 🔐 User authentication with JWT
-- 🎤 Speech-to-Text transcription
-- 🤖 AI-generated meeting notes using Hugging Face BART
-- 📝 Save and retrieve meeting summaries
-- 📄 Export meeting notes as PDF and DOCX
-- 📱 Responsive user interface
-- ☁️ MongoDB database integration
+-  Real-time video conferencing using WebRTC
+-  Live chat with Socket.IO
+-  Create and join secure meeting rooms
+-  User authentication with JWT
+-  Speech-to-Text transcription
+-  AI-generated meeting notes using Hugging Face BART
+-  Save and retrieve meeting summaries
+-  Export meeting notes as PDF and DOCX
+-  Responsive user interface
+-  MongoDB database integration
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - React.js
@@ -49,7 +49,7 @@ The platform enables real-time video conferencing, live chat, speech-to-text tra
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 REUNRISE-Project
@@ -80,7 +80,7 @@ REUNRISE-Project
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Clone the Repository
 
@@ -136,23 +136,20 @@ npm run dev
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### Home Page
-
-> Add screenshot here
+<img width="1914" height="1031" alt="Screenshot 2026-03-25 000249" src="https://github.com/user-attachments/assets/7e4b640b-8862-45af-b7c0-86573ad42e22" />
 
 ### Meeting Room
-
-> Add screenshot here
+<img width="1917" height="1028" alt="Screenshot 2026-03-25 000610" src="https://github.com/user-attachments/assets/118dc280-37d5-4a33-b2dd-c026ad6b62b2" />
 
 ### AI Meeting Notes
-
-> Add screenshot here
+<img width="914" height="603" alt="Screenshot 2026-03-25 000849" src="https://github.com/user-attachments/assets/4a5ba070-5cac-4938-a406-e0de7fa461d9" />
 
 ---
 
-## 📊 Key Functionalities
+##  Key Functionalities
 
 - User Registration & Login
 - Create Meeting
@@ -167,7 +164,7 @@ npm run dev
 
 ---
 
-## 🔒 Security Features
+##  Security Features
 
 - JWT Authentication
 - Password Hashing
@@ -177,23 +174,7 @@ npm run dev
 
 ---
 
-## 🚀 Deployment
-
-### Frontend
-
-Vercel
-
-### Backend
-
-Railway / Render
-
-### Database
-
-MongoDB Atlas
-
----
-
-## 📈 Future Enhancements
+## Future Enhancements
 
 - Meeting Recording
 - Calendar Integration
@@ -205,6 +186,3 @@ MongoDB Atlas
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License.
